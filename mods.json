@@ -1,22 +1,22 @@
 {
   "versions": {
     "1.21.11": {
-      "version": "1.4.3+mc1.21.11",
-      "file": "cosmic-visuals-plus-1.4.3+mc1.21.11.jar",
-      "sha256": "bfb7e101a7267eec40763162aa88c9c8b9ec2d9b28eb65cf10ba52b561582d5c",
-      "sig": "sDiFr4TvMcM4VtNmQRdoNaTJn5ziiRy/ZlG66uNZvv/6zQUwDo2eWgY+b4giiA2wVsXC7+ixgdafzVt0qZxfDw=="
+      "version": "1.4.5+mc1.21.11",
+      "file": "cosmic-visuals-plus-1.4.5+mc1.21.11.jar",
+      "sha256": "dd5a935bf118d465ac8659d0c39f00bfcefc0753507192ba128cd44edaac7996",
+      "sig": "XAmX60VmdOLUxdlY3csNiPDk+dkek/ScldbfF+cN+jOW/5uZajQWLXRKji1RIBU7Pw+SGiPhOlKpwCnXDnb1Cg=="
     },
     "1.21.4": {
-      "version": "1.4.3+mc1.21.4",
-      "file": "cosmic-visuals-plus-1.4.3+mc1.21.4.jar",
-      "sha256": "68885fd74d9afad00af56b060c353b8cad95086f04bac237e56f4f141c4d5b1e",
-      "sig": "GDCMN+WOGazS8TxKYV3flYV8L7GA3bDCjXyV3mUduEUctXSw4QWw+9U0hmFR0AunnNf68eP+HRpAC4ehQ44HDA=="
+      "version": "1.4.5+mc1.21.4",
+      "file": "cosmic-visuals-plus-1.4.5+mc1.21.4.jar",
+      "sha256": "41a94b3ac669891d98441d7a7b2a339b27e0d7267d7e1b224a6d1bbe730cbcf9",
+      "sig": "wnd8JEzFAYASUY0H5CTMLgaqWjqN8PQc1j32Fpooz/FPnBMSayU5WhYJBde/zLPtcIAHSlldOJXl8Q28lDWJCg=="
     },
     "1.21.1": {
-      "version": "1.4.3+mc1.21.1",
-      "file": "cosmic-visuals-plus-1.4.3+mc1.21.1.jar",
-      "sha256": "fdafccb72fb4482327c5017667e9253b608daa1ac4cf571bd8c16576ce82aac7",
-      "sig": "fE5JZ0IJBZKhrdECXRxpF5RlWuNeOAwuP82CykakKqz2JeIQZmtpDGfogq1LOilnhFcfL9elEIm7yLj/feXuBA=="
+      "version": "1.4.5+mc1.21.1",
+      "file": "cosmic-visuals-plus-1.4.5+mc1.21.1.jar",
+      "sha256": "12f8e681aceaef227f2ea7269c2b38945b09c92eb96dd8630d324ef965cd01ce",
+      "sig": "WpZi1K8umkOtfnaRXHskfxwYiqQOL2YCPCCs1t0TkeShdGDEnF0yQu+hHXLVsjVhhUK9u9/N2b1FDE0elT8CBw=="
     }
   }
 }
